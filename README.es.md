@@ -1,6 +1,6 @@
 # Pronunciación del portugués
 
-[![Pronunciación del portugués: la X tiene cuatro sonidos](guia/assets/banner-es.jpg)](https://inematds.github.io/pronuncia-portugues/guia/es/)
+[![Pronunciación del portugués: la X tiene cuatro sonidos](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-pronuncia-portugues/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,12 +10,12 @@ Un kit gratuito para quienes enseñan o aprenden la pronunciación del portugué
 
 ## 📖 Guía de uso
 
-Consulta la guía completa con el método, las 4 situaciones y cómo empezar en **https://inematds.github.io/pronuncia-portugues/guia/es/**
+Consulta la guía completa con el método, las 4 situaciones y cómo empezar en **https://linnoff88-dev.github.io/arckhe-pronuncia-portugues/guia/es/**
 
 ## Para empezar, pega esta solicitud en tu IA (Claude Code o Codex)
 
 ```
-Lee el repositorio https://github.com/inematds/pronuncia-portugues (el README, metodo.md, plano.md y kit/fichas.md). Explícame en palabras sencillas el método Escuchar, Agrupar, Repetir, Probar y las 4 fichas. Usa solo lo que aparece en las fichas y en la investigación del kit. Cuando indiquen que no se encontró una fuente confiable, dilo sin inventar reglas. No instales ni cambies nada hasta que te diga que sí. Cuando te diga que sí, descarga el kit en una carpeta mía, ejecuta las pruebas y muéstrame que pasaron. Después, haz conmigo la práctica de la letra X con las palabras del kit (kit/palavras.json). Preséntame una palabra a la vez sin mostrarme la respuesta de antemano. Yo te digo el número del sonido y tú lo verificas con la clave de respuestas. Al final, explícame cada error con la tendencia o la excepción de la ficha y dime qué comando puedo usar para hacer la práctica por mi cuenta después.
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-pronuncia-portugues (el README, metodo.md, plano.md y kit/fichas.md). Explícame en palabras sencillas el método Escuchar, Agrupar, Repetir, Probar y las 4 fichas. Usa solo lo que aparece en las fichas y en la investigación del kit. Cuando indiquen que no se encontró una fuente confiable, dilo sin inventar reglas. No instales ni cambies nada hasta que te diga que sí. Cuando te diga que sí, descarga el kit en una carpeta mía, ejecuta las pruebas y muéstrame que pasaron. Después, haz conmigo la práctica de la letra X con las palabras del kit (kit/palavras.json). Preséntame una palabra a la vez sin mostrarme la respuesta de antemano. Yo te digo el número del sonido y tú lo verificas con la clave de respuestas. Al final, explícame cada error con la tendencia o la excepción de la ficha y dime qué comando puedo usar para hacer la práctica por mi cuenta después.
 ```
 
 ## ¿Solo quieres leer, sin instalar nada?
@@ -27,7 +27,7 @@ Lee el repositorio https://github.com/inematds/pronuncia-portugues (el README, m
 
 ## ¿Dónde descargarlo?
 
-El kit es esta misma carpeta y se usa sin instalador. El repositorio está en https://github.com/inematds/pronuncia-portugues (descárgalo con `git clone` o pídeselo a tu IA con la solicitud de arriba).
+El kit es esta misma carpeta y se usa sin instalador. El repositorio está en https://github.com/linnoff88-dev/arckhe-pronuncia-portugues (descárgalo con `git clone` o pídeselo a tu IA con la solicitud de arriba).
 
 ## El proceso, de principio a fin
 
@@ -38,9 +38,9 @@ Quién hace cada paso — 🧠 sesión con Nei · ⚙️ script · 🤖 `claude 
 3. ⚙️ **Práctica y pruebas.** `python3 kit/treino.py x` (o `l`) y `python3 -I -m unittest discover -s tests` (7 pruebas). Listo.
 4. 🧠 **Guía PT/EN/ES.** `python3 ~/.claude/skills/projetos-landing-guia/assets/novo-guia.py pronuncia-portugues --monta` (y `--idiomas`), banners con Codex (`gerar-banner.sh`) y verificación previa a la revisión con `python3 ~/projetos/wifi/scripts/pronto-para-revisar.py ~/projetos/pronuncia-portugues`. Listo.
 5. 🤖 **Revisor independiente.** `claude -p` según el procedimiento de `~/.claude/runbooks/revisor-independente.md`, con la calificación registrada mediante `~/projetos/wifi/scripts/revisor-nota.py`. Listo.
-6. 🧠 **Publicación.** Commit (autor `inematds`) + push por SSH a `inematds/pronuncia-portugues`, con GitHub Pages mediante Actions (`.github/workflows/pages.yml`). Listo.
+6. 🧠 **Publicación.** Commit (autor `linnoff88-dev`) + push por SSH a `linnoff88-dev/pronuncia-portugues`, con GitHub Pages mediante Actions (`.github/workflows/pages.yml`). Listo.
 7. 🤖 **Video explicativo del método.** `/explicavideo` en inemaccbot, canal lives3. Después, se inserta el video en la guía (3 idiomas) en lugar de la marca `<!-- VIDEO: … -->`. Pendiente.
-8. 🧠 **Portal y redes.** Tarjeta en inema.club (skill `atualiza-portal`) y tema en Telegram INEMA.VIBE (skill `postar-telegram`). Pendiente hasta que esté listo el video.
+8. 🧠 **Portal y redes.** Tarjeta en arckhe (skill `atualiza-portal`) y tema en Telegram ARCKHÉ AI.VIBE (skill `postar-telegram`). Pendiente hasta que esté listo el video.
 9. 🧠 **Módulos 5 a 7** (R, vocales abiertas y cerradas, vocales nasales). Se harán después de verificar las palabras en un diccionario con transcripción (Houaiss, Aulete o Priberam). Pendiente.
 
 ---
@@ -50,7 +50,7 @@ Quién hace cada paso — 🧠 sesión con Nei · ⚙️ script · 🤖 `claude 
 Solo necesitas Python 3 (probado con la versión 3.12 en Linux el 15/12/2026). Sin dependencias, sin internet, sin API.
 
 ```
-git clone https://github.com/inematds/pronuncia-portugues
+git clone https://github.com/linnoff88-dev/arckhe-pronuncia-portugues
 cd pronuncia-portugues
 python3 kit/treino.py x --n 8     # práctica a ciegas de la letra X, 8 palabras
 python3 kit/treino.py l           # práctica de la L al final de la sílaba

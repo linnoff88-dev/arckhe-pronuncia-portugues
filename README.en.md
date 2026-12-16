@@ -1,6 +1,6 @@
 # Brazilian Portuguese Pronunciation
 
-[![Brazilian Portuguese pronunciation — X has four sounds](guia/assets/banner-en.jpg)](https://inematds.github.io/pronuncia-portugues/guia/en/)
+[![Brazilian Portuguese pronunciation — X has four sounds](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-pronuncia-portugues/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,12 +10,12 @@ A free kit for anyone teaching or learning Brazilian Portuguese pronunciation, f
 
 ## 📖 User guide
 
-Read the full guide for the method, the four pronunciation topics, and how to get started. **https://inematds.github.io/pronuncia-portugues/guia/en/**
+Read the full guide for the method, the four pronunciation topics, and how to get started. **https://linnoff88-dev.github.io/arckhe-pronuncia-portugues/guia/en/**
 
 ## To get started, paste this prompt into your AI assistant (Claude Code or Codex)
 
 ```
-Read the repository at https://github.com/inematds/pronuncia-portugues (the README, metodo.md, plano.md, and kit/fichas.md). Explain the Listen, Group, Repeat, Test method and the four reference sheets in plain language. Use only what is in the reference sheets and the kit’s research. Wherever they say “no reliable source found,” say so and don’t make up a rule. Wait for my explicit approval before installing or changing anything. Once I approve, download the kit to a folder of mine, run the tests, and show me that they passed. Then give me the drill for the letter X using the words from the kit (kit/palavras.json). Show me one word at a time and keep the answer hidden until I respond. I’ll give you the sound number, and you’ll check it against the answer key. At the end, explain each mistake using the pattern or exception from the reference sheet, and give me the command to run the drill on my own later.
+Read the repository at https://github.com/linnoff88-dev/arckhe-pronuncia-portugues (the README, metodo.md, plano.md, and kit/fichas.md). Explain the Listen, Group, Repeat, Test method and the four reference sheets in plain language. Use only what is in the reference sheets and the kit’s research. Wherever they say “no reliable source found,” say so and don’t make up a rule. Wait for my explicit approval before installing or changing anything. Once I approve, download the kit to a folder of mine, run the tests, and show me that they passed. Then give me the drill for the letter X using the words from the kit (kit/palavras.json). Show me one word at a time and keep the answer hidden until I respond. I’ll give you the sound number, and you’ll check it against the answer key. At the end, explain each mistake using the pattern or exception from the reference sheet, and give me the command to run the drill on my own later.
 ```
 
 ## Just want to read without installing anything?
@@ -27,7 +27,7 @@ Read the repository at https://github.com/inematds/pronuncia-portugues (the READ
 
 ## Where can I download it?
 
-The kit is this folder and requires no installer. Download the repository at https://github.com/inematds/pronuncia-portugues using `git clone`, or ask your AI assistant using the prompt above.
+The kit is this folder and requires no installer. Download the repository at https://github.com/linnoff88-dev/arckhe-pronuncia-portugues using `git clone`, or ask your AI assistant using the prompt above.
 
 ## The process, start to finish
 
@@ -38,9 +38,9 @@ Who does the work — 🧠 session with Nei · ⚙️ script · 🤖 `claude -p`
 3. ⚙️ **Drill and tests** — `python3 kit/treino.py x` (or `l`) and `python3 -I -m unittest discover -s tests` (7 tests). Complete.
 4. 🧠 **PT/EN/ES guide** — `python3 ~/.claude/skills/projetos-landing-guia/assets/novo-guia.py pronuncia-portugues --monta` (and `--idiomas`), banners generated with Codex (`gerar-banner.sh`), and the pre-review check `python3 ~/projetos/wifi/scripts/pronto-para-revisar.py ~/projetos/pronuncia-portugues`. Complete.
 5. 🤖 **Independent review** — `claude -p` following the runbook `~/.claude/runbooks/revisor-independente.md`, with the review score recorded using `~/projetos/wifi/scripts/revisor-nota.py`. Complete.
-6. 🧠 **Publishing** — commit (author `inematds`) and push via SSH to `inematds/pronuncia-portugues`. GitHub Pages publishes via Actions (`.github/workflows/pages.yml`). Complete.
+6. 🧠 **Publishing** — commit (author `linnoff88-dev`) and push via SSH to `linnoff88-dev/pronuncia-portugues`. GitHub Pages publishes via Actions (`.github/workflows/pages.yml`). Complete.
 7. 🤖 **Video explaining the method** — use `/explicavideo` in inemaccbot for the lives3 channel, then embed the video in all three language versions of the guide in place of the `<!-- VIDEO: … -->` marker. Pending.
-8. 🧠 **Portal and social media** — add a card on inema.club (skill `atualiza-portal`) and a topic in INEMA.VIBE on Telegram (skill `postar-telegram`). Pending until the video is ready.
+8. 🧠 **Portal and social media** — add a card on arckhe (skill `atualiza-portal`) and a topic in ARCKHÉ AI.VIBE on Telegram (skill `postar-telegram`). Pending until the video is ready.
 9. 🧠 **Modules 5–7** (R, open and closed vowels, nasal vowels) — first check the words in a dictionary with pronunciation transcriptions (Houaiss, Aulete, or Priberam). Pending.
 
 ---
@@ -50,7 +50,7 @@ Who does the work — 🧠 session with Nei · ⚙️ script · 🤖 `claude -p`
 The kit only requires Python 3 (tested with 3.12 on Linux on December 15, 2026). It runs offline without dependencies or API access.
 
 ```
-git clone https://github.com/inematds/pronuncia-portugues
+git clone https://github.com/linnoff88-dev/arckhe-pronuncia-portugues
 cd pronuncia-portugues
 python3 kit/treino.py x --n 8     # blind drill for the letter X, 8 words
 python3 kit/treino.py l           # drill for L at the end of a syllable
